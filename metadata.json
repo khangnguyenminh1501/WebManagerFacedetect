@@ -1,0 +1,6 @@
+
+{
+  "name": "FleetSafe AI - Enterprise Safety Monitor",
+  "description": "A high-performance fleet management and driver safety monitoring dashboard using Gemini-inspired aesthetics and real-time data visualization.",
+  "requestFramePermissions": ["camera"]
+}
